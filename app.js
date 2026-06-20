@@ -1,0 +1,83 @@
+tailwind.config = {
+    darkMode: "class",
+    theme: {
+        extend: {
+            "colors": {
+                "on-secondary-fixed": "#390c00",
+                "inverse-surface": "#ffd9df",
+                "error-container": "#93000a",
+                "tertiary-fixed": "#ffdad3",
+                "error": "#ffb4ab",
+                "secondary": "#ffb59d",
+                "surface-bright": "#681e33",
+                "primary": "#ffb4a8",
+                "secondary-container": "#cd4101",
+                "on-surface": "#ffd9df",
+                "on-primary": "#680100",
+                "primary-container": "#ff5540",
+                "on-secondary-fixed-variant": "#832600",
+                "secondary-fixed": "#ffdbd0",
+                "on-tertiary-fixed-variant": "#8e1400",
+                "on-background": "#ffd9df",
+                "on-tertiary": "#650b00",
+                "inverse-primary": "#c00400",
+                "on-secondary-container": "#fff7f4",
+                "surface-variant": "#62192f",
+                "outline-variant": "#603e39",
+                "secondary-fixed-dim": "#ffb59d",
+                "on-secondary": "#5d1800",
+                "tertiary-fixed-dim": "#ffb4a5",
+                "surface-tint": "#ffb4a8",
+                "surface": "#30000f",
+                "surface-container-lowest": "#26000b",
+                "on-primary-fixed": "#410100",
+                "on-tertiary-fixed": "#3e0400",
+                "on-error-container": "#ffdad6",
+                "inverse-on-surface": "#5d142b",
+                "on-primary-fixed-variant": "#930300",
+                "outline": "#b18780",
+                "primary-fixed": "#ffdad4",
+                "tertiary": "#ffb4a5",
+                "on-surface-variant": "#ebbbb4",
+                "primary-fixed-dim": "#ffb4a8",
+                "on-error": "#690005",
+                "background": "#30000f",
+                "surface-container-highest": "#62192f",
+                "surface-container-high": "#540d25",
+                "tertiary-container": "#ff5636",
+                "surface-container-low": "#3f0017",
+                "on-primary-container": "#5c0100",
+                "surface-container": "#46021a",
+                "on-tertiary-container": "#580900",
+                "surface-dim": "#30000f"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "unit": "4px",
+                "maze-cell": "40px",
+                "margin-desktop": "32px",
+                "margin-mobile": "16px",
+                "gutter": "16px"
+            },
+            "fontFamily": {
+                "headline-lg": ["Anybody"],
+                "body-md": ["JetBrains Mono"],
+                "headline-lg-mobile": ["Anybody"],
+                "headline-xl": ["Anybody"],
+                "label-sm": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-lg-mobile": ["32px", {"lineHeight": "36px", "fontWeight": "700"}],
+                "headline-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "700"}]
+            }
+        },
+    },
+}
